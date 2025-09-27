@@ -1,0 +1,50 @@
+html, body { margin: 0; height: 100%; background: radial-gradient(1200px 800px at 70% 0%, #0e1630, #0b0f18 60%); color: #e8eef6; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+
+header { display:flex; justify-content: space-between; align-items:center; padding: 12px 16px; background: #101726; position: sticky; top: 0; z-index: 5; box-shadow: 0 2px 10px rgba(0,0,0,.3); }
+header h1 { margin: 0; font-size: 18px; }
+#balanceWrap { display:flex; align-items:center; gap: 8px; }
+#balanceWrap button { background:#1f8ef1; border:none; color:#fff; padding:6px 10px; border-radius:8px; cursor:pointer; }
+#balanceWrap #resetFunds { background:#e53935; }
+
+#tabs { display:flex; gap:8px; padding: 10px 16px; background:#0f1524; border-bottom:1px solid rgba(255,255,255,.07); position: sticky; top: 48px; z-index: 4; }
+#tabs button { background:#152041; color:#cfe3ff; border:1px solid rgba(255,255,255,.1); padding:8px 12px; border-radius:10px; cursor:pointer; }
+#tabs button.active { outline:2px solid #1f8ef1; }
+
+main { padding: 14px 16px 60px; display:grid; gap: 14px; }
+.panel { background: linear-gradient(180deg, rgba(18,25,46,.9), rgba(11,17,33,.9)); border:1px solid rgba(255,255,255,.06); border-radius:14px; padding: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.panel .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom: 10px; }
+.panel .controls label { background:#0b1222; padding:6px 8px; border-radius:8px; border:1px solid rgba(255,255,255,.06); }
+.panel .controls input, .panel .controls select { background:transparent; border:none; color:#e8eef6; outline:none; width: 80px; }
+.panel .primary { background:#1f8ef1; border:none; color:#fff; padding:10px 14px; border-radius:10px; font-weight:800; cursor:pointer; }
+
+.panel .stage { display:flex; gap: 12px; align-items:center; justify-content: space-between; min-height: 80px; }
+.result { font-size: 26px; font-weight: 900; letter-spacing: .5px; }
+.payout { color:#a9c1f7; opacity: .85; }
+
+.panel { display:none; }
+.panel.visible { display:block; }
+
+.stage.slots { display:block; }
+.reels { display:flex; gap:8px; justify-content:center; padding: 12px 0; }
+.reel { font-size: 52px; background:#0b1222; border:1px solid rgba(255,255,255,.08); border-radius:10px; width: 90px; height: 90px; display:flex; align-items:center; justify-content:center; box-shadow: inset 0 0 20px rgba(0,0,0,.25); }
+
+footer { position: fixed; bottom:0; left:0; right:0; padding: 10px 16px; background:#101726; color:#9eb8e0; }
+
+.toast { position: fixed; left:50%; transform: translateX(-50%); bottom: 70px; padding: 10px 12px; background:#192544; color:#fff; border-radius:10px; box-shadow:0 4px 16px rgba(0,0,0,.4); z-index: 6; }
+.toast.hidden { display: none; }
+
+/* Utility */
+.hidden { display: none; }
+
+/* Roulette visual frame */
+#rouCanvas { background: radial-gradient(circle at 50% 40%, #203157, #0b1222 70%); border-radius: 50%; border: 6px solid #16213a; box-shadow: inset 0 0 30px rgba(0,0,0,.6), 0 10px 30px rgba(0,0,0,.45); }
+
+/* Blackjack cards */
+.stage.bj { gap: 20px; align-items: flex-start; }
+.hand { background: rgba(0,0,0,.15); border:1px solid rgba(255,255,255,.06); border-radius: 10px; padding: 10px; min-width: 220px; }
+.hand .label { font-weight: 800; color: #a9c1f7; margin-bottom: 6px; }
+.cards { display: flex; gap: 8px; flex-wrap: wrap; min-height: 86px; }
+.card { width: 60px; height: 86px; border-radius: 8px; background: linear-gradient(180deg,#fff,#f2f5ff); color:#0b0f18; border: 1px solid #d6d9e3; display:flex; align-items:center; justify-content:center; font-weight: 900; position: relative; box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+.card span { position:absolute; right:6px; bottom: 4px; font-size: 18px; }
+.card.red { color:#b71c1c; }
+.card.back { background: repeating-linear-gradient(45deg,#0f5,#0f5 10px,#0a4 10px,#0a4 20px); border-color:#083; color: transparent; }
